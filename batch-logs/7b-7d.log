@@ -1,0 +1,109 @@
+Exploring prime ladder graph with 7 digits in base 7.
+
+
+Degree Statistics:
+Minimum degree: 0
+Maximum degree: 8
+Mean degree: 2.24493
+Standard deviation: 1.27756
+Distribution: 
+	0: 3898
+	1: 12297
+	2: 16734
+	3: 12912
+	4: 6246
+	5: 2019
+	6: 411
+	7: 62
+	8: 8
+
+
+Component Statistics:
+Number of components: 5120
+Size distribution: 
+	1: 3898
+	2: 709
+	3: 244
+	4: 95
+	5: 48
+	6: 29
+	7: 14
+	8: 8
+	9: 1
+	10: 2
+	11: 1
+	12: 2
+	14: 1
+	17: 2
+	18: 1
+	21: 1
+	229: 1
+	303: 1
+	314: 1
+	375: 1
+	398: 1
+	399: 1
+	401: 1
+	424: 1
+	436: 1
+	464: 2
+	479: 1
+	501: 1
+	517: 1
+	538: 1
+	549: 2
+	550: 1
+	552: 1
+	569: 1
+	573: 1
+	575: 1
+	577: 1
+	589: 1
+	596: 1
+	605: 2
+	609: 1
+	612: 1
+	619: 1
+	645: 2
+	762: 1
+	771: 1
+	773: 1
+	795: 1
+	803: 1
+	809: 1
+	812: 1
+	816: 1
+	824: 1
+	831: 2
+	833: 1
+	837: 1
+	845: 1
+	847: 1
+	848: 1
+	851: 1
+	852: 1
+	861: 1
+	887: 1
+	1099: 1
+	1105: 1
+	1112: 1
+	1123: 1
+	1129: 1
+	1172: 1
+	1177: 1
+	1179: 1
+	1183: 1
+	1253: 1
+	1554: 1
+	1597: 1
+
+
+Largest Component:
+Size: 1597
+Fractional Size: 0.029256
+
+
+Largest Component Statistics (Exact):
+Average shortest path: 9.41481
+Diameter: 23
+Pairs: 1274406

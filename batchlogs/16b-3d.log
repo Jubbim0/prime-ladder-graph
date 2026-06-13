@@ -1,0 +1,39 @@
+Exploring prime ladder graph with 3 digits in base 16.
+
+
+Degree Statistics:
+Minimum degree: 3
+Maximum degree: 15
+Mean degree: 8.56863
+Standard deviation: 1.87611
+Distribution: 
+	3: 1
+	4: 5
+	5: 13
+	6: 48
+	7: 79
+	8: 111
+	9: 100
+	10: 78
+	11: 44
+	12: 18
+	13: 10
+	14: 2
+	15: 1
+
+
+Component Statistics:
+Number of components: 1
+Size distribution: 
+	510: 1
+
+
+Largest Component:
+Size: 510
+Fractional Size: 1
+
+
+Largest Component Statistics (Exact):
+Average shortest path: 3.6367
+Diameter: 6
+Pairs: 129795

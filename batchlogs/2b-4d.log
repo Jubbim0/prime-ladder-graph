@@ -1,0 +1,27 @@
+Exploring prime ladder graph with 4 digits in base 2.
+
+
+Degree Statistics:
+Minimum degree: 0
+Maximum degree: 0
+Mean degree: 0
+Standard deviation: 0
+Distribution: 
+	0: 2
+
+
+Component Statistics:
+Number of components: 2
+Size distribution: 
+	1: 2
+
+
+Largest Component:
+Size: 1
+Fractional Size: 0.5
+
+
+Largest Component Statistics (Exact):
+Average shortest path: 0
+Diameter: 0
+Pairs: 0

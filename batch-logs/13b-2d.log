@@ -1,0 +1,32 @@
+Exploring prime ladder graph with 2 digits in base 13.
+
+
+Degree Statistics:
+Minimum degree: 2
+Maximum degree: 6
+Mean degree: 3.94118
+Standard deviation: 0.872494
+Distribution: 
+	2: 2
+	3: 7
+	4: 17
+	5: 7
+	6: 1
+
+
+Component Statistics:
+Number of components: 2
+Size distribution: 
+	16: 1
+	18: 1
+
+
+Largest Component:
+Size: 18
+Fractional Size: 0.529412
+
+
+Largest Component Statistics (Exact):
+Average shortest path: 2.20261
+Diameter: 4
+Pairs: 153

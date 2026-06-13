@@ -1,0 +1,37 @@
+Exploring prime ladder graph with 7 digits in base 4.
+
+
+Degree Statistics:
+Minimum degree: 0
+Maximum degree: 7
+Mean degree: 2.95659
+Standard deviation: 1.33007
+Distribution: 
+	0: 28
+	1: 157
+	2: 320
+	3: 380
+	4: 284
+	5: 127
+	6: 38
+	7: 2
+
+
+Component Statistics:
+Number of components: 32
+Size distribution: 
+	1: 28
+	2: 2
+	6: 1
+	1298: 1
+
+
+Largest Component:
+Size: 1298
+Fractional Size: 0.971557
+
+
+Largest Component Statistics (Exact):
+Average shortest path: 8.44231
+Diameter: 18
+Pairs: 841753

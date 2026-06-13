@@ -42,6 +42,7 @@ struct ComponentInfo {
     std::vector<int> componentIDs; // componentIDs[i] = componentID vertex of primes[i]
     std::vector<int> sizeDistribution; // sizeDistribution[i] = number of components of size i
     std::vector<int> largestComponentVertices; // vertex IDs for the largest component
+    double fractionalLargestComponentSize;
 };
 
 ComponentInfo buildComponents(const Graph& primeGraph);

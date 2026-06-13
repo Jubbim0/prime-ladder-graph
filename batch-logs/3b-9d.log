@@ -1,0 +1,52 @@
+Exploring prime ladder graph with 9 digits in base 3.
+
+
+Degree Statistics:
+Minimum degree: 0
+Maximum degree: 5
+Mean degree: 1.31304
+Standard deviation: 1.00389
+Distribution: 
+	0: 303
+	1: 548
+	2: 358
+	3: 139
+	4: 29
+	5: 3
+
+
+Component Statistics:
+Number of components: 539
+Size distribution: 
+	1: 303
+	2: 93
+	3: 43
+	4: 30
+	5: 17
+	6: 16
+	7: 10
+	8: 4
+	9: 4
+	10: 1
+	11: 2
+	12: 3
+	13: 3
+	14: 3
+	15: 1
+	17: 1
+	19: 1
+	20: 1
+	21: 1
+	35: 1
+	47: 1
+
+
+Largest Component:
+Size: 47
+Fractional Size: 0.034058
+
+
+Largest Component Statistics (Exact):
+Average shortest path: 4.91952
+Diameter: 11
+Pairs: 1081

@@ -1,0 +1,41 @@
+Exploring prime ladder graph with 6 digits in base 6.
+
+
+Degree Statistics:
+Minimum degree: 0
+Maximum degree: 13
+Mean degree: 6.62982
+Standard deviation: 1.96266
+Distribution: 
+	0: 2
+	1: 8
+	2: 40
+	3: 134
+	4: 332
+	5: 594
+	6: 755
+	7: 721
+	8: 608
+	9: 351
+	10: 194
+	11: 65
+	12: 27
+	13: 5
+
+
+Component Statistics:
+Number of components: 3
+Size distribution: 
+	1: 2
+	3834: 1
+
+
+Largest Component:
+Size: 3834
+Fractional Size: 0.999479
+
+
+Largest Component Statistics (Exact):
+Average shortest path: 5.59511
+Diameter: 10
+Pairs: 7347861

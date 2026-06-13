@@ -1,0 +1,56 @@
+Exploring prime ladder graph with 5 digits in base 13.
+
+
+Degree Statistics:
+Minimum degree: 0
+Maximum degree: 11
+Mean degree: 3.96275
+Standard deviation: 1.63306
+Distribution: 
+	0: 236
+	1: 1313
+	2: 3811
+	3: 6169
+	4: 6752
+	5: 5347
+	6: 3055
+	7: 1292
+	8: 408
+	9: 111
+	10: 13
+	11: 2
+
+
+Component Statistics:
+Number of components: 273
+Size distribution: 
+	1: 236
+	2: 15
+	3: 6
+	1347: 1
+	1380: 1
+	1592: 1
+	1596: 1
+	1605: 1
+	1618: 1
+	1628: 1
+	1648: 1
+	1826: 1
+	1909: 1
+	1911: 1
+	1915: 1
+	1918: 1
+	1949: 1
+	2151: 1
+	2232: 1
+
+
+Largest Component:
+Size: 2232
+Fractional Size: 0.0782911
+
+
+Largest Component Statistics (Exact):
+Average shortest path: 6.75715
+Diameter: 14
+Pairs: 2489796

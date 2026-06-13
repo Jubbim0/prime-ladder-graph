@@ -197,8 +197,14 @@ ComponentInfo buildComponents(const Graph& primeGraph) {
 
     nComponents++;
   }
+  double largestComponentFraction = 0.0;
+  if (n > 0) {
+    largestComponentFraction =
+        static_cast<double>(largestComponentVertices.size()) /
+        static_cast<double>(n);
+  }
 
-  return {nComponents, componentIDs, sizeDistribution, largestComponentVertices};
+  return {nComponents, componentIDs, sizeDistribution, largestComponentVertices, largestComponentFraction};
 }
 
 void printComponentStats(const ComponentInfo &info) {
@@ -207,6 +213,7 @@ void printComponentStats(const ComponentInfo &info) {
     if (info.sizeDistribution[i] == 0) {continue;}
     std::cout << "\t"<< i << ": " << info.sizeDistribution[i] << "\n";
   }
+  std::cout << "\n\nLargest Component:\n" << "Size: " << info.largestComponentVertices.size() << "\nFractional Size: " << info.fractionalLargestComponentSize << "\n";
 }
 
 // Compute BFS distances from the given vertex ID to every vertex ID.

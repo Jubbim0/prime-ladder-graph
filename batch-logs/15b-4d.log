@@ -1,0 +1,47 @@
+Exploring prime ladder graph with 4 digits in base 15.
+
+
+Degree Statistics:
+Minimum degree: 1
+Maximum degree: 14
+Mean degree: 7.73913
+Standard deviation: 1.95729
+Distribution: 
+	1: 1
+	2: 6
+	3: 49
+	4: 163
+	5: 387
+	6: 657
+	7: 858
+	8: 949
+	9: 775
+	10: 500
+	11: 257
+	12: 76
+	13: 29
+	14: 8
+
+
+Component Statistics:
+Number of components: 8
+Size distribution: 
+	512: 1
+	516: 1
+	572: 1
+	586: 1
+	593: 1
+	605: 1
+	663: 1
+	668: 1
+
+
+Largest Component:
+Size: 668
+Fractional Size: 0.141676
+
+
+Largest Component Statistics (Exact):
+Average shortest path: 3.96329
+Diameter: 7
+Pairs: 222778

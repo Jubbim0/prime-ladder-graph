@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "base": 16,
+    "digits": 2,
+    "lower_bound": 16,
+    "upper_bound": 256
+  },
+  "graph": {
+    "vertex_count": 48,
+    "edge_count": 185,
+    "possible_digit_substitutions_per_vertex": 30
+  },
+  "prime_density": {
+    "observed_prime_count": 48,
+    "interval_size": 240,
+    "observed_density": 0.2000000000
+  },
+  "degree_stats": {
+    "min": 5,
+    "max": 11,
+    "mean": 7.7083333333,
+    "standard_deviation": 1.4713702986,
+    "histogram": [0, 0, 0, 0, 0, 4, 7, 9, 13, 10, 4, 1]
+  },
+  "component_stats": {
+    "count": 1,
+    "size_histogram": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],
+    "largest_component_size": 48,
+    "largest_component_fraction": 1.0000000000
+  },
+  "largest_component_shortest_paths": {
+    "average_shortest_path": 2.2278368794,
+    "diameter": 4,
+    "pair_count": 1128,
+    "method": "exact"
+  },
+  "approximation_settings": {
+    "exact_vertex_threshold": 5000,
+    "bfs_sample_count": 100,
+    "pair_sample_count": 500
+  }
+}

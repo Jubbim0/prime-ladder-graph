@@ -1,0 +1,46 @@
+Exploring prime ladder graph with 8 digits in base 6.
+
+
+Degree Statistics:
+Minimum degree: 0
+Maximum degree: 18
+Mean degree: 6.90232
+Standard deviation: 2.16791
+Distribution: 
+	0: 24
+	1: 233
+	2: 1213
+	3: 3680
+	4: 8391
+	5: 13508
+	6: 17909
+	7: 18337
+	8: 15872
+	9: 11191
+	10: 6601
+	11: 3269
+	12: 1382
+	13: 487
+	14: 144
+	15: 45
+	16: 8
+	17: 4
+	18: 1
+
+
+Component Statistics:
+Number of components: 25
+Size distribution: 
+	1: 24
+	102275: 1
+
+
+Largest Component:
+Size: 102275
+Fractional Size: 0.999765
+
+
+Largest Component Statistics (Approximate):
+Average shortest path: 7.706
+Diameter: 13
+Pairs: 500

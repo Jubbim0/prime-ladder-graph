@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include "json_writer.hpp"
 #include "prime_graph.hpp"
 
 // Usage: compile with g++ -std=c++20 -Wall -Wextra *.cpp -o explore
@@ -33,9 +34,11 @@ int main(int argc, char* argv[]) {
   if (componentInfo.largestComponentVertices.size() > MAX_VERTICES_FOR_EXACT) {
     LargestComponentStats largestComponentStats = computeApproximateLargestComponentStats(primeLadder, componentInfo.largestComponentVertices);
     printApproximateLargestComponentStats(largestComponentStats);
+    writeResultsToJSON(primeLadder, degStats, componentInfo, largestComponentStats);
   } else {
     LargestComponentStats largestComponentStats = computeExactLargestComponentStats(primeLadder, componentInfo.largestComponentVertices);
     printExactLargestComponentStats(largestComponentStats);
+    writeResultsToJSON(primeLadder, degStats, componentInfo, largestComponentStats);
   }
   return 0;
 }
